@@ -5,3 +5,4 @@ Solution:
 Build an easy-to-use, customizable crime heat map for home-buyers.
 
 Concept Mockup:
+![CrimeAround.me Mock-up](https://raw.githubusercontent.com/codefortulsa/CodeAcross2016/master/images/crimearoundme.png)
