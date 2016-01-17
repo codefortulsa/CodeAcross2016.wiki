@@ -46,4 +46,19 @@ Build an easy-to-use trip planner for pedestrian & bicycle safety.
 ### Intersections
 * Curb radius
 * Sight distance impediments - signs, landscaping
+* Turn restrictions
+
+### Maintenance
+* Signs & Traffic Markings
+* Sweeping
+* Snow/Ice removal
+* Landscaping
+* Pavement marking
+* Pothole repair
+
+### Historical data analysis
 * [City of Tulsa Collision Data](https://www.cityoftulsa.org/our-city/open-tulsa/open-tulsa-dataset-list.aspx)
+
+### Crowd-sourced data
+* [OpenStreetMap](http://www.openstreetmap.org/#map=18/36.15926/-95.99457)
+* [Strava](http://labs.strava.com/)
