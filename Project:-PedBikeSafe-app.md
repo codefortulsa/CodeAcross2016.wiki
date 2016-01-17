@@ -5,3 +5,4 @@ Solution:
 Build an easy-to-use trip planner for pedestrian & bicycle safety.
 
 Concept Mockup:
+![PedBikeSafe mock-ups](https://raw.githubusercontent.com/codefortulsa/CodeAcross2016/master/images/pedbikesafe.png)
